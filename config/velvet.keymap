@@ -59,30 +59,6 @@
 
 / {
     behaviors {
-        td_q: td_q {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_Q";
-            #binding-cells = <0>;
-            tapping-term-ms = <250>;
-            bindings = <&kp Q>, <&kp LS(Q)>;
-        };
-
-        td_t_mouse: td_t_mouse {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_T_MOUSE";
-            #binding-cells = <0>;
-            tapping-term-ms = <200>;
-            bindings = <&kp T>, <&mkp MCLK>;
-        };
-
-        td_semi: td_semi {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_SEMI";
-            #binding-cells = <0>;
-            tapping-term-ms = <200>;
-            bindings = <&kp SEMI>, <&kp LS(SEMI)>;
-        };
-
         aholdtap: aholdtap {
             compatible = "zmk,behavior-hold-tap";
             label = "AHOLDTAP";
@@ -328,10 +304,10 @@
             label = "MOUSE";
             bindings = <
 &trans  &trans  &trans  &trans  &trans     &trans                &trans     &trans    &trans  &trans     &trans  &trans
-&trans  &trans  &trans  &trans  &trans     &trans     &trans     &mkp RCLK     &trans    &trans  &trans     &trans  &trans
-&trans  &trans  &trans  &trans    &trans  &trans     &trans     &mkp MCLK  &mkp MB5  &trans  &trans     &trans  &trans
-&trans  &trans  &trans  &trans    &trans   &trans     &trans     &trans  &mkp MB4  &trans  &trans     &trans  &trans
-        &trans  &trans  &mkp MCLK  &mkp LCLK  &mkp MB4          &mkp LCLK  &trans    &trans  &mkp RCLK  &trans
+&trans  &trans  &trans  &mkp MB3 &mkp MB5   &trans     &trans     &mkp MB5      &trans    &trans  &trans     &trans  &trans
+&trans  &trans  &trans  &mkp MB2  &mkp MB4 &trans     &trans     &mkp MCLK  &mkp MB2  &trans  &trans     &trans  &trans
+&trans  &trans  &trans  &trans    &trans   &trans     &trans     &tog SCROLL &mkp MB4  &trans  &trans     &trans  &trans
+        &trans  &trans  &trans     &mkp LCLK  &trans            &mkp LCLK  &trans    &trans  &mkp RCLK  &trans
             >;
         };
 
