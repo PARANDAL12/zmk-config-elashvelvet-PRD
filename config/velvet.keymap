@@ -177,16 +177,6 @@
             bindings = <&msc>, <&msc>;
             tap-ms = <40>;
         };
-
-       scroll_mode: scroll_mode {
-            compatible = "zmk,behavior-hold-tap";
-            label = "SCROLL_MODE";
-            #binding-cells = <2>;
-            bindings = <&tog>, <&mo>;
-
-            tapping-term-ms = <3000>;
-            flavor = "tap-preferred";
-        };
     };
     combos {
         compatible = "zmk,combos";
@@ -314,9 +304,9 @@
             label = "MOUSE";
             bindings = <
 &trans  &trans  &trans  &trans  &trans     &trans                &trans     &trans    &trans  &trans     &trans  &trans
-&trans  &trans  &trans  &mkp MB3 &mkp MB5   &trans     &trans     &mkp MB5      &trans    &trans  &trans     &trans  &trans
-&trans  &trans  &trans  &mkp MB2  &mkp MB4 &trans     &trans     &mkp MCLK  &mkp MB4  &trans  &trans     &trans  &trans
-&trans  &trans  &trans  &trans    &trans   &trans     &trans     &scroll_mode 5 5 &mkp MB2  &trans  &trans     &trans  &trans
+&trans  &trans  &trans  &trans   &trans     &trans     &trans     &mkp MB5      &trans    &trans  &trans     &trans  &trans
+&mkp MB2 &trans  &trans  &trans    &trans   &mkp MB3   &trans     &mkp MCLK  &mkp MB4  &trans  &trans     &trans  &trans
+&trans  &trans  &trans  &trans    &trans   &trans     &trans     &sl SCROLL       &mkp MB2  &trans  &trans     &trans  &trans
         &trans  &trans  &trans     &mkp LCLK  &trans            &mkp LCLK  &trans    &trans  &trans  &trans
             >;
         };
@@ -326,7 +316,7 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans     &trans                &trans     &trans    &trans  &trans     &trans  &trans
 &trans  &trans  &trans  &trans &trans   &trans     &trans     &trans      &trans    &trans  &trans     &trans  &trans
-&trans  &trans  &trans  &mkp RCLK  &trans &trans     &trans     &trans  &mkp MB4  &trans  &trans     &trans  &trans
+&mkp MB2 &trans  &trans  &trans     &trans &mkp MB3   &trans     &trans  &mkp MB4  &trans  &trans     &trans  &trans
 &trans  &trans  &trans  &trans    &trans   &trans     &trans     &tog SCROLL &mkp RCLK  &trans  &trans     &trans  &trans
         &trans  &trans  &trans     &mkp LCLK  &trans            &mkp LCLK  &trans    &trans  &trans  &trans
             >;
