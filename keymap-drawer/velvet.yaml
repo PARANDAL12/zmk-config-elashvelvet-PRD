@@ -343,8 +343,8 @@ layers:
   - {t: ▽, type: trans}
   - '&mkp MB3'
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - '&mkp MB4'
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
