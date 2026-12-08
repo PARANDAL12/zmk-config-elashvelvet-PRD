@@ -306,7 +306,7 @@
 &trans  &trans  &trans  &trans  &trans     &trans                &trans     &trans    &trans  &trans     &trans  &trans
 &trans  &trans  &trans  &mkp MB3 &mkp MB5   &trans     &trans     &mkp MB5      &trans    &trans  &trans     &trans  &trans
 &trans  &trans  &trans  &mkp MB2  &mkp MB4 &trans     &trans     &mkp MCLK  &mkp MB2  &trans  &trans     &trans  &trans
-&trans  &trans  &trans  &trans    &trans   &trans     &trans     &tog SCROLL &mkp MB4  &trans  &trans     &trans  &trans
+&trans  &trans  &trans  &trans    &trans   &trans     &trans     &sl SCROLL &mkp MB4  &trans  &trans     &trans  &trans
         &trans  &trans  &trans     &mkp LCLK  &trans            &mkp LCLK  &trans    &trans  &mkp RCLK  &trans
             >;
         };
