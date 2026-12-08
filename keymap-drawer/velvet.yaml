@@ -12,7 +12,7 @@ layers:
   - PgUp
   - PgDn
   - {t: \, s: '|'}
-  - {t: GAME, h: to}
+  - '&game_toggle'
   - $$mdi:apple-keyboard-caps$$
   - {t: B, h: SCROLL}
   - {t: W, s: Sft+Ctl+S}
