@@ -294,7 +294,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&scroll_mode 5'
+  - {t: SCROLL, h: SCROLL}
   - '&mkp MB2'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
