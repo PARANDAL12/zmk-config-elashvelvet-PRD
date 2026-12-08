@@ -187,11 +187,11 @@
             flavor = "hold-preferred";
             hold-while-undecided;
         };
-        game_toggle: game_toggle {
+       game_toggle: game_toggle {
             compatible = "zmk,behavior-hold-tap";
             label = "GAME_TOGGLE";
             #binding-cells = <0>;
-            bindings = <&tog 3>, <&none>;
+            bindings = <&tog 3 &none>;
             tapping-term-ms = <1500>;
             flavor = "hold-preferred";
         };
