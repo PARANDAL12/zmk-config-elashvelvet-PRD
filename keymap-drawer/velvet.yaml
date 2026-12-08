@@ -281,8 +281,8 @@ layers:
   - {t: ▽, type: trans}
   - '&mkp MB3'
   - {t: ▽, type: trans}
-  - '&mkp MCLK'
   - '&mkp MB4'
+  - '&mkp MCLK'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
