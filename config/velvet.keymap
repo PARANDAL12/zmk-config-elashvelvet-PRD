@@ -182,7 +182,7 @@
             compatible = "zmk,behavior-hold-tap";
             label = "SCROLL_MODE";
             #binding-cells = <2>;
-            bindings = <&mo>, <&tog>;
+            bindings = <&tog>, <&mo>;
 
             tapping-term-ms = <3000>;
             flavor = "tap-preferred";
