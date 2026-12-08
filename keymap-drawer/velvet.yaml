@@ -294,7 +294,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: SCROLL, h: '$$mdi:gesture-tap-hold$$'}
+  - {t: SCROLL, h: SCROLL}
   - '&mkp MB2'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
