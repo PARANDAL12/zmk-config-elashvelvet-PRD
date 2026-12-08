@@ -177,12 +177,14 @@
             bindings = <&msc>, <&msc>;
             tap-ms = <40>;
         };
-        scroll_mode: scroll_mode {
+
+       scroll_mode: scroll_mode {
             compatible = "zmk,behavior-hold-tap";
             label = "SCROLL_MODE";
-            #binding-cells = <0>;
-            bindings = <&mo 5>, <&tog 5>;
-            tapping-term-ms = <3000>;
+            #binding-cells = <1>;
+            bindings = <&mo>, <&tog>;
+
+            tapping-term-ms = <2000>;
             flavor = "hold-preferred";
         };
     };
