@@ -185,7 +185,7 @@
             bindings = <&mo>, <&tog>;
 
             tapping-term-ms = <3000>;
-            flavor = "hold-preferred";
+            flavor = "tap-preferred";
         };
     };
     combos {
