@@ -325,8 +325,8 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans     &trans                &trans     &trans    &trans  &trans     &trans  &trans
 &trans  &trans  &trans  &trans   &trans     &trans     &trans     &mkp MB5      &trans    &trans  &trans     &trans  &trans
-&mkp MB2 &trans  &trans  &trans    &trans   &mkp MB3   &trans     &mkp MB4  &mkp MCLK  &trans  &trans     &trans  &trans
-&trans  &trans  &trans  &trans    &trans   &trans     &trans     &scroll_mode 5 5      &mkp MB2  &trans  &trans     &trans  &trans
+&mkp MB2 &trans  &trans  &trans    &trans   &trans    &trans     &mkp MB4  &mkp MCLK  &trans  &trans     &trans  &trans
+&trans  &trans  &trans  &trans    &trans   &mkp MB3     &trans     &scroll_mode 5 5      &mkp MB2  &trans  &trans     &trans  &trans
         &trans  &trans  &trans     &mkp LCLK  &trans            &mkp LCLK  &trans    &trans  &trans  &trans
             >;
         };
@@ -336,8 +336,8 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans     &trans                &trans     &trans    &trans  &trans     &trans  &trans
 &trans  &trans  &trans  &trans &trans   &trans     &trans     &trans      &trans    &trans  &trans     &trans  &trans
-&mkp MB2 &trans  &trans  &trans     &trans &mkp MB3   &trans     &mkp MB4  &trans  &trans  &trans     &trans  &trans
-&trans  &trans  &trans  &trans    &trans   &trans     &trans     &tog SCROLL &mkp RCLK  &trans  &trans     &trans  &trans
+&mkp MB2 &trans  &trans  &trans     &trans   &trans   &trans     &mkp MB4  &trans  &trans  &trans     &trans  &trans
+&trans  &trans  &trans  &trans    &trans   &mkp MB3     &trans     &tog SCROLL &mkp RCLK  &trans  &trans     &trans  &trans
         &trans  &trans  &trans     &mkp LCLK  &trans            &mkp LCLK  &trans    &trans  &trans  &trans
             >;
         };
