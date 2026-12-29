@@ -352,7 +352,7 @@
 &trans  &trans  &trans  &trans &trans   &trans     &trans     &trans      &trans    &trans  &trans     &trans  &trans
 &mkp MB2 &trans  &trans  &trans     &trans   &trans   &trans     &mkp MB4  &trans  &trans  &trans     &trans  &trans
 &trans  &trans  &trans  &trans    &trans   &mkp MB3     &trans     &tog SCROLL &mkp RCLK  &trans  &trans     &trans  &trans
-        &trans  &trans  &trans     &mkp LCLK  &trans            &lclk_to_base  &trans    &trans  &trans  &trans
+        &trans  &trans  &trans     &mkp LCLK  &trans            &lclk_exit_scroll  &trans    &trans  &trans  &trans
             >;
         };
 
