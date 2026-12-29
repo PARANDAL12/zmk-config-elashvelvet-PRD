@@ -264,6 +264,20 @@
             timeout-ms = <90>;
         };
     };
+   macros {
+        // 좌클릭 후 스크롤 레이어만 토글 해제
+        lclk_exit_scroll: lclk_exit_scroll {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <10>;
+            bindings
+                = <&macro_tap &mkp LCLK>
+                , <&macro_tap &tog SCROLL> // 5 대신 본인의 스크롤 레이어 번호/이름 입력
+                ;
+        };
+    };
+};
 
     keymap {
         compatible = "zmk,keymap";
@@ -338,7 +352,7 @@
 &trans  &trans  &trans  &trans &trans   &trans     &trans     &trans      &trans    &trans  &trans     &trans  &trans
 &mkp MB2 &trans  &trans  &trans     &trans   &trans   &trans     &mkp MB4  &trans  &trans  &trans     &trans  &trans
 &trans  &trans  &trans  &trans    &trans   &mkp MB3     &trans     &tog SCROLL &mkp RCLK  &trans  &trans     &trans  &trans
-        &trans  &trans  &trans     &mkp LCLK  &trans            &mkp LCLK  &trans    &trans  &trans  &trans
+        &trans  &trans  &trans     &mkp LCLK  &trans            &lclk_to_base  &trans    &trans  &trans  &trans
             >;
         };
 
