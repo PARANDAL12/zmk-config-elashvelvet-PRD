@@ -277,7 +277,7 @@
                 ;
         };
     };
-};
+
 
     keymap {
         compatible = "zmk,keymap";
