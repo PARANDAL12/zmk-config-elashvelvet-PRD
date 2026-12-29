@@ -367,7 +367,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: '&mkp LCLK', type: held alternate}
   - {type: held alternate}
-  - '&mkp LCLK'
+  - '&lclk_exit_scroll'
   - {type: held alternate}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
